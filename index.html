@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#070b14" />
+  <title>Neon Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <h1>SNAKE</h1>
+        <div class="tagline">Neon edition</div>
+      </div>
+      <div class="stats">
+        <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+        <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+        <div class="stat"><span>Speed</span><strong id="speed">1</strong></div>
+      </div>
+    </header>
+
+    <div class="stage" id="stage">
+      <canvas id="game" aria-label="Snake game board"></canvas>
+      <div class="overlay show" id="overlay">
+        <div class="panel">
+          <h2 id="ovTitle">Neon Snake</h2>
+          <p id="ovText">Eat apples to grow. Don't hit the walls or yourself.</p>
+          <button class="primary" id="ovBtn">Play</button>
+          <div class="hint">
+            Arrows / WASD to move &middot; <kbd>Space</kbd> to pause
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="actions">
+        <button class="ghost" id="pauseBtn">Pause</button>
+        <button class="ghost" id="soundBtn">Sound On</button>
+      </div>
+      <div class="dpad" aria-label="Touch controls">
+        <button class="up" data-dir="0,-1" aria-label="Up">&#9650;</button>
+        <button class="left" data-dir="-1,0" aria-label="Left">&#9664;</button>
+        <div class="dot">&#9679;</div>
+        <button class="right" data-dir="1,0" aria-label="Right">&#9654;</button>
+        <button class="down" data-dir="0,1" aria-label="Down">&#9660;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
