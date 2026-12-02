@@ -1,31 +1,30 @@
-# Neon Snake
+# Neon Snake 3D
 
-A polished, dependency-free Snake game that runs in the browser.
+A neon Snake game rendered in real 3D with Three.js. It runs entirely in the
+browser with no build step and no external network calls.
 
-## Play
-
-Double-click `start.bat`, or run:
+**[Play it](snake-game/)** — open `snake-game/start.bat`, or run:
 
 ```bat
-py -m http.server 8000
+cd snake-game
+py -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open <http://localhost:8000>.
+Then visit <http://localhost:8000>.
 
-## Controls
+## What's inside
 
-| Action | Keys |
+| Path | Description |
 | --- | --- |
-| Move | Arrow keys / WASD |
-| Pause / resume | Space or P |
-| Start / restart | Enter or the on-screen button |
+| `snake-game/` | The 3D game (current version) |
+| `snake-game/classic/` | The original flat 2D version, kept intact |
 
-On phones and tablets, swipe on the board or use the on-screen D-pad.
+## Features
 
-## Rules
+- Continuous 3D snake body with a rounded, tapered tube and an animated head
+- Floating neon board, glowing apples and golden bonus, spark particles
+- Mouse/touch orbit, wheel and pinch zoom, follow camera
+- Keyboard, swipe and on-screen D-pad controls
+- Hamiltonian autopilot that can fill all 484 cells
 
-- Eat red apples to grow and score 10 points.
-- Every 5 apples a golden apple appears for 9 seconds, worth 50 points.
-- Speed increases with every apple.
-- Hitting a wall or your own body ends the run.
-- Your best score is saved in the browser.
+See [snake-game/README.md](snake-game/README.md) for controls and details.

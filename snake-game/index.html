@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#05080f" />
+  <title>Neon Snake 3D</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="brand">
+        <h1>SNAKE<span>3D</span></h1>
+        <div class="tagline">Neon arcade</div>
+      </div>
+      <div class="stats">
+        <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+        <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+        <div class="stat"><span>Speed</span><strong id="speed">1</strong></div>
+      </div>
+    </header>
+
+    <div class="stage" id="stage">
+      <canvas id="game" aria-label="3D snake game board"></canvas>
+      <div class="overlay show" id="overlay">
+        <div class="panel">
+          <h2 id="ovTitle">Neon Snake 3D</h2>
+          <p id="ovText">Eat apples, chase the gold, and don't hit the walls.</p>
+          <button class="primary" id="ovBtn">Play</button>
+          <div class="hint">
+            Arrows / WASD to move &middot; <kbd>Space</kbd> to pause
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="actions">
+        <button class="ghost" id="pauseBtn">Pause</button>
+        <button class="ghost" id="soundBtn">Sound On</button>
+        <button class="ghost" id="camBtn">Follow Cam</button>
+      </div>
+      <div class="dpad" aria-label="Touch controls">
+        <button class="up" data-dir="0,-1" aria-label="Up">&#9650;</button>
+        <button class="left" data-dir="-1,0" aria-label="Left">&#9664;</button>
+        <div class="dot">&#9679;</div>
+        <button class="right" data-dir="1,0" aria-label="Right">&#9654;</button>
+        <button class="down" data-dir="0,1" aria-label="Down">&#9660;</button>
+      </div>
+    </div>
+
+    <div class="foot">
+      <span>Drag the board to look around &middot; <kbd>F</kbd> follow &middot; <kbd>R</kbd> reset view</span>
+      <a href="classic/">Classic 2D</a>
+    </div>
+  </div>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
